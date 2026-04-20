@@ -11,29 +11,13 @@ services:
       - key: PORT
         value: 10000
       - key: DB_HOST
-        fromDatabase:
-          name: project-manager-db
-          property: host
+        value: dpg-df1uc8vf7vs739d9ksg-a.oregon-postgres.render.com
       - key: DB_PORT
-        fromDatabase:
-          name: project-manager-db
-          property: port
+        value: 5432
       - key: DB_USER
-        fromDatabase:
-          name: project-manager-db
-          property: user
+        value: project_manager_9ic3_user
       - key: DB_PASSWORD
-        fromDatabase:
-          name: project-manager-db
-          property: password
+        value: vw8uZ19I23d1fY6b4coA8M7zqEvethKYNLio
       - key: DB_NAME
-        fromDatabase:
-          name: project-manager-db
-          property: database
+        value: project_manager_9ic3
     autoDeploy: true
-
-databases:
-  - name: project-manager-db
-    databaseName: project_manager_9ic3
-    user: project_manager_9ic3_user
-    plan: starter
