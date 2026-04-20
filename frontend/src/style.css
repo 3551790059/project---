@@ -1,0 +1,58 @@
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+#app {
+  height: 100%;
+}
+
+/* 响应式断点 */
+@media (max-width: 1920px) {
+  .container {
+    max-width: 1800px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1680px) {
+  .container {
+    max-width: 1560px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1440px) {
+  .container {
+    max-width: 1320px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1366px) {
+  .container {
+    max-width: 1246px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1280px) {
+  .container {
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    max-width: 904px;
+    margin: 0 auto;
+  }
+}

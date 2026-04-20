@@ -1,0 +1,39 @@
+services:
+  - type: web
+    name: project-manager
+    env: node
+    plan: starter
+    buildCommand: |
+      cd backend && npm install
+      cd ../frontend && npm install && npm run build
+    startCommand: cd backend && npm start
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: DB_HOST
+        fromDatabase:
+          name: project-manager-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: project-manager-db
+          property: port
+      - key: DB_USER
+        fromDatabase:
+          name: project-manager-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: project-manager-db
+          property: password
+      - key: DB_NAME
+        fromDatabase:
+          name: project-manager-db
+          property: database
+    autoDeploy: true
+
+databases:
+  - name: project-manager-db
+    databaseName: project_manager
+    user: project_manager
+    plan: starter
